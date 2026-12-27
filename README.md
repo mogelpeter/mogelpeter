@@ -27,10 +27,10 @@ I also contribute to [DQIX Enhanced](https://github.com/sackchief/dqix-enhanced)
 
 Older ones: [active-developer-badge](https://github.com/mogelpeter/active-developer-badge), [proxy-scraper](https://github.com/mogelpeter/proxy-scraper), [ArchiSteamFarm-Installer](https://github.com/mogelpeter/ArchiSteamFarm-Installer), [paperMC-setup](https://github.com/mogelpeter/paperMC-setup), [german-swearword-list](https://github.com/mogelpeter/german-swearword-list)
 
-## What I work with
+## Tech Stack
 
-**Languages:** C, Rust, Python, TypeScript, JavaScript, C#, Java, Elixir, PowerShell, Shell
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,rust,python,ts,js,nodejs,html,css,cs,java,elixir,powershell,bash,docker,githubactions&theme=dark&perline=8" alt="C, Rust, Python, TypeScript, JavaScript, Node.js, HTML, CSS, C#, Java, Elixir, PowerShell, Bash, Docker, GitHub Actions"></a>
 
-**Tools:** Ghidra, SDL3, Docker, Proxmox, GitHub Actions
+**Also:** Ghidra, SDL3, Proxmox
 
 **Picked up lately:** reverse engineering ARM code, static recompilation, native Windows apps in Rust

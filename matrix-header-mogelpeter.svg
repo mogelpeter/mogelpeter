@@ -41,13 +41,6 @@
       text-anchor: middle;
     }
     
-    .subtitle {
-      font-family: 'Courier New', monospace;
-      font-size: 20px;
-      fill: #0f0;
-      animation: glow 3s ease-in-out infinite;
-      text-anchor: middle;
-    }
   </style>
   
   <rect class="matrix-bg" width="800" height="200" />
@@ -77,6 +70,5 @@
   <text x="660" y="75" class="digit" style="animation-duration: 9s;">R</text>
   
   <!-- Matrix-Text in der Mitte -->
-  <text x="400" y="100" class="title">MOGELPETER</text>
-  <text x="400" y="140" class="subtitle">Matrix Coding Environment</text>
+  <text x="400" y="112" class="title">MOGELPETER</text>
 </svg>
