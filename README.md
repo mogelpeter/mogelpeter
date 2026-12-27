@@ -1,56 +1,36 @@
-<h1 align="center">Hi 👋, I'm lyx aka mogelpeter</h1>
+<img src="matrix-header-mogelpeter.svg" width="100%" alt="mogelpeter">
 
+I'm lyx. I started out with Discord bots and small Python scripts. These days I mostly bring old Nintendo DS games to the PC and write tools I need myself.
 
-<table border="0" align="center">
-<tr border="0">
-<td width="50%" align="center">
-  
-  ## 📊 GitHub Stats
-  
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=mogelpeter&theme=chartreuse-dark&show_icons=true&count_private=true" />
-  <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="" src="https://github-readme-streak-stats.herokuapp.com/?user=mogelpeter&theme=chartreuse-dark&hide_border=false" /> 
-</td>
+## Nintendo DS games on PC
 
-<td width="50%" align="center">
+The first two are static recompilations: the game's ARM code is translated to C and compiled as a normal PC program. You need your own ROM, no game data is included.
 
-  ## 🛠️ Languages and Tools
-  
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=mogelpeter&theme=chartreuse-dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
-  
-</td>
-</tr>
-</table>
+- [Dragon Ball Z: Attack of the Saiyans Enhanced](https://github.com/mogelpeter/Dragon-Ball-Z-Attack-of-the-Saiyans-Enhanced): Windows, Linux and Steam Deck, with an installer that builds the game for you
+- [Dragon Quest Monsters: Joker 2 Enhanced](https://github.com/mogelpeter/Dragon_Quest_Monsters_Joker_2_Enhanced): same idea, still early
+- [DQIX Enhanced AR](https://github.com/mogelpeter/DQIX-Enhanced-AR): Action Replay style cheat menu, now part of DQIX Enhanced itself
 
-<br>
+I also contribute to [DQIX Enhanced](https://github.com/sackchief/dqix-enhanced) by sackchief, the PC version of Dragon Quest IX. Snapshots, the battle overlay and several widescreen fixes are mine ([merged pull requests](https://github.com/sackchief/dqix-enhanced/pulls?q=is%3Apr+is%3Amerged+author%3Amogelpeter)).
 
-<div align="center">
-  <h2><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35"> Tech Stack</h2>
-  
-  <p>
-    <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python&theme=dark&perline=5" />
-    </a>
-  </p>
-</div>
+## Other projects
 
-<br>
+| Project | What it does | Language |
+|---|---|---|
+| [firewall-app](https://github.com/mogelpeter/firewall-app) | Blocks programs in Windows Firewall, asks before new connections, shows traffic per program | Rust |
+| [ControllerBattery](https://github.com/mogelpeter/ControllerBattery) | Battery level of PlayStation and Xbox controllers in the tray | C# |
+| [gnome-manager](https://github.com/mogelpeter/gnome-manager) | Self-hosted Discord bot with a web panel | TypeScript |
+| [tft-tracker](https://github.com/mogelpeter/tft-tracker) | Discord bot that posts ranked TFT games and results, based on SailorSnoW's TFT-LP-Tracker | Elixir |
+| [cobbledex](https://github.com/mogelpeter/cobbledex) | Live Pokédex website for Cobblemon servers | Java |
+| [CotL-Mod-Manager](https://github.com/mogelpeter/CotL-Mod-Manager) | Mod manager for Cult of the Lamb | C# |
+| [SteamWorkshopImageChanger](https://github.com/mogelpeter/SteamWorkshopImageChanger) | Changes the preview image of your Workshop items | PowerShell |
+| [BIOS-Utility](https://github.com/mogelpeter/BIOS-Utility) | Backs up and restores BIOS settings | Python |
 
+Older ones: [active-developer-badge](https://github.com/mogelpeter/active-developer-badge), [proxy-scraper](https://github.com/mogelpeter/proxy-scraper), [ArchiSteamFarm-Installer](https://github.com/mogelpeter/ArchiSteamFarm-Installer), [paperMC-setup](https://github.com/mogelpeter/paperMC-setup), [german-swearword-list](https://github.com/mogelpeter/german-swearword-list)
 
+## What I work with
 
-<div align="center">
-  <a href="https://github.com/mogelpeter" target="_blank">
-    <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=green" alt=github style="margin-bottom: 5px;" />
-  </a>
-  <!-- Weitere Social Media Links hier -->
-</div>
+**Languages:** C, Rust, Python, TypeScript, JavaScript, C#, Java, Elixir, PowerShell, Shell
 
-<br>
+**Tools:** Ghidra, SDL3, Docker, Proxmox, GitHub Actions
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mogelpeter&label=Profile%20Matrix%20Views&color=00ff00&style=for-the-badge" alt="mogelpeter" /> 
-</div>
-
-<div align="center">
-  <img src="matrix-footer-mogelpeter.svg" width="100%" alt="Matrix Footer">
-</div>
+**Picked up lately:** reverse engineering ARM code, static recompilation, native Windows apps in Rust
